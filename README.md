@@ -10,5 +10,5 @@ ghcr.io/你的用户名/memos:latest
 
 ## 同步状态
 
-- Last sync: 2026-12-04 10:37:35 (CST)
+- Last sync: 2026-12-05 17:54:51 (CST)
 - Version: 26.11.3
